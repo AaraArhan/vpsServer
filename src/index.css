@@ -1,0 +1,31 @@
+:root {
+  font-family: 'Manrope', system-ui, sans-serif;
+  color: #f6f7f2;
+  background: #0b0e0b;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  background: #0b0e0b;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(
+      circle at 12% 10%,
+      rgba(200, 255, 61, 0.035),
+      transparent 24%
+    ),
+    #0b0e0b;
+}
+
+::selection {
+  color: #0b0e0b;
+  background: #c8ff3d;
+}
